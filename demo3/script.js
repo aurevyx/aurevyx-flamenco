@@ -243,7 +243,7 @@ addEventListener('resize', () => { center(); if (reduce) drawWave(); });
 let selStyle = '';
 function renderChips() {
   $('#chips').innerHTML = STYLES.map((s) => `<button class="sty" type="button" data-id="${esc(s.id)}" aria-pressed="${s.id === selStyle}">${esc(L(s))}</button>`).join('');
-  $('#styleCta').innerHTML = selStyle ? t('style.cta', { style: L(byId(STYLES, selStyle)) }) : t('style.cta0');
+  $('#styleCta').innerHTML = !selStyle ? t('style.cta0') : selStyle === 'otros' ? t('style.ctaOther') : t('style.cta', { style: L(byId(STYLES, selStyle)) });
 }
 $('#chips').addEventListener('click', (e) => { const b = e.target.closest('.sty'); if (!b) return; selStyle = selStyle === b.dataset.id ? '' : b.dataset.id; renderChips(); });
 $('#styleCta').onclick = () => openOrder(selStyle ? { style: selStyle } : {});

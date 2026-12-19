@@ -340,6 +340,8 @@ input[type=range] { width: 100%; accent-color: var(--rose); min-width: 0; height
 .sty { border: 0; border-radius: 999px; padding: 13px 20px; font: 600 clamp(15px, 1.5vw, 18px)/1 var(--f-body); background: rgba(255, 255, 255, .07); box-shadow: inset 0 0 0 1px var(--line-d); color: var(--on-d); transition: transform .2s, background .2s; }
 .sty:hover { transform: translateY(-3px); background: rgba(255, 255, 255, .14); }
 .sty[aria-pressed="true"] { background: var(--rose); color: #19090A; box-shadow: 0 10px 26px -10px var(--rose); }
+.sty[data-id="otros"] { background: rgba(212, 165, 83, .14); color: var(--rose-2); box-shadow: inset 0 0 0 1.5px var(--rose-2); font-weight: 700; }
+.sty[data-id="otros"][aria-pressed="true"] { background: var(--rose-2); color: #19090A; box-shadow: 0 10px 26px -10px var(--rose); }
 .sty:nth-child(5n+1) { font: italic 500 clamp(19px, 1.9vw, 23px)/1 var(--f-display); padding-block: 11px; }
 .style-cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 32px; color: var(--mut-d); }
 

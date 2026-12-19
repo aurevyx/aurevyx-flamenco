@@ -15,7 +15,7 @@ window.STORE_TEXT = {
       'rot': ['Mom', 'your wedding', 'his 40th birthday', 'Grandpa', 'your best friend', 'your anniversary'],
       'final.note': 'From {from} · One payment',
       'foot.rights': '© {year} {brand}',
-      'style.cta': 'Create a {style} song', 'style.cta0': 'Create my song',
+      'style.cta': 'Create a {style} song', 'style.cta0': 'Create my song', 'style.ctaOther': 'Request my custom style',
       'occ.go': 'Start this song →',
       'plan.cta': 'Choose {plan}', 'plan.pick': 'Our suggestion', 'plan.once': 'one payment',
       'price.from': 'from {n}', 'special.cta': 'Ask for this',
@@ -52,12 +52,12 @@ window.STORE_TEXT = {
       'nav.samples': 'Muestras', 'nav.how': 'Cómo funciona', 'nav.styles': 'Estilos', 'nav.pricing': 'Precios',
       'nav.reviews': 'Opiniones', 'nav.faq': 'Preguntas', 'nav.cta': 'Crear una canción', 'nav.lang': 'Idioma', 'nav.main': 'Principal',
 
-      'hero.eyebrow': 'Canciones a medida · Todos los estilos',
+      'hero.eyebrow': 'Canciones a medida · Todos los estilos musicales',
       'hero.h1': 'Convierte su historia en una <em>canción única</em> con alma y emoción.',
-      'hero.sub': 'Cuéntanos sobre esa persona con unas respuestas sencillas. Escribimos la letra con tus recuerdos, producimos la música en el estilo que elijas —del flamenco y la rumba al pop, urbano, rock o canción de autor— y te enviamos una canción terminada, lista para emocionar.',
+      'hero.sub': 'Cuéntanos sobre esa persona con unas respuestas sencillas. Escribimos la letra con tus recuerdos y producimos tu canción en <strong>cualquier estilo que nos pidas</strong> —flamenco, bachata, pop, urbano, balada, salsa, rock o cualquier otro— lista para emocionar.',
       'hero.cta': 'Crear su canción', 'hero.listen': 'Escuchar una muestra',
-      'hero.t1': 'Entrega rápida en 24–48 h', 'hero.t2': 'Pago fácil por Bizum o PayPal', 'hero.t3': '100% escrita a medida · Todos los estilos',
-      'hero.c1': 'Para mamá · Rumba flamenca', 'hero.c2': 'La letra sigue la música', 'hero.c3': 'Español · English',
+      'hero.t1': 'Entrega rápida en 24–48 h', 'hero.t2': 'Pago fácil por Bizum o PayPal', 'hero.t3': 'Cualquier estilo musical · 100% a medida',
+      'hero.c1': 'Flamenco, Bachata, Pop y más', 'hero.c2': 'La letra sigue la música', 'hero.c3': 'Español · English',
       'hero.np': 'Muestra', 'hero.for': 'Para',
       'rot': ['mamá', 'tu boda', 'sus 40 años', 'el abuelo', 'tu mejor amiga', 'tu aniversario'],
 
@@ -94,10 +94,10 @@ window.STORE_TEXT = {
       'story.title': 'Guía de canciones', 'story.kind': 'Preguntas guiadas',
       'story.ph': 'Escribe tu respuesta…', 'story.send': 'Enviar',
 
-      'styles.eyebrow': 'Estilos disponibles', 'styles.h2': 'Flamenco, pop, urbano, rock… <em>el estilo que más te emocione.</em>',
-      'styles.sub': 'Elige un estilo para empezar. ¿No sabes cuál encaja mejor? Descríbenos el sentimiento y elegimos el sonido contigo.',
-      'styles.note': '¿Buscas otro estilo o fusión? Escríbelo directamente en tu pedido.',
-      'style.cta': 'Crear una canción de {style}', 'style.cta0': 'Crear mi canción',
+      'styles.eyebrow': 'Todos los estilos musicales', 'styles.h2': 'Flamenco, pop, bachata, rock… <em>o el estilo que tú quieras.</em>',
+      'styles.sub': 'Estos son los más pedidos, pero creamos canciones en cualquier género del mundo (bachata, salsa, balada, reguetón, rap, country, mariachi…). Si no ves el tuyo, pulsa «+ Otros estilos» y dínoslo en tu pedido.',
+      'styles.note': '¿No está el tuyo arriba? Elige «+ Otros estilos» y escríbelo en tu pedido.',
+      'style.cta': 'Crear una canción de {style}', 'style.cta0': 'Crear mi canción', 'style.ctaOther': 'Pedir mi estilo personalizado',
 
       'occ.eyebrow': 'Cualquier persona. Cualquier celebración.', 'occ.h2': 'Una canción para <em>cada momento importante.</em>',
       'occ.sub': 'Elige una ocasión para empezar tu pedido. Cada tarjeta muestra el tipo de verso que puede llevar su letra.',
@@ -188,6 +188,7 @@ window.STORE_TEXT = {
     { id: 'folclorecanario', en: 'Canarian Folklore', es: 'Folclore canario' },
     { id: 'folclorevasco', en: 'Basque Folklore (Trikitixa)', es: 'Folclore vasco (trikitixa)' },
     { id: 'celtairlandes', en: 'Epic Celtic-Irish', es: 'Celta-irlandés (épico)' },
+    { id: 'otros', en: '+ Other styles (ask for any genre!)', es: '+ Otros estilos (¡pide el que quieras!)' },
   ],
 
   /* Occasion cards. `line` is an example lyric line. The first six are also the song guide's quick answers. */
