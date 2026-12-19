@@ -251,11 +251,11 @@ input[type=range] { width: 100%; accent-color: var(--rose); min-width: 0; height
 .real-card { background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02)); box-shadow: inset 0 0 0 1px var(--line-d); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; transition: transform .25s, box-shadow .25s; }
 .real-card:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(240, 207, 133, .45), 0 24px 48px -20px rgba(0, 0, 0, .75); }
 .real-card.playing { box-shadow: inset 0 0 0 1.5px var(--rose-2), 0 20px 50px -16px rgba(212, 165, 83, .35); }
-.real-cover { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--wine-1); }
+.real-cover { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: var(--wine-1); }
 .real-cover img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; display: block; transition: transform .5s ease; }
 .real-card.playing .real-cover img { transform: scale(1.05); }
 .real-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(14, 5, 6, .9) 100%); pointer-events: none; }
-.real-badge { position: absolute; top: 14px; left: 14px; z-index: 2; padding: 6px 12px; border-radius: 999px; font: 700 12px/1 var(--f-body); letter-spacing: .04em; background: rgba(14, 5, 6, .78); border: 1px solid rgba(240, 207, 133, .42); color: var(--rose-2); backdrop-filter: blur(8px); }
+.real-badge { position: absolute; bottom: 14px; left: 14px; z-index: 2; padding: 6px 12px; border-radius: 999px; font: 700 12px/1 var(--f-body); letter-spacing: .04em; background: rgba(14, 5, 6, .78); border: 1px solid rgba(240, 207, 133, .42); color: var(--rose-2); backdrop-filter: blur(8px); }
 .real-play { position: absolute; right: 16px; bottom: 14px; z-index: 3; width: 52px; height: 52px; border-radius: 50%; border: 0; background: linear-gradient(180deg, var(--rose-2), var(--rose)); color: #19090A; display: grid; place-items: center; box-shadow: 0 10px 26px -6px rgba(212, 165, 83, .6); transition: transform .2s; }
 .real-play:hover { transform: scale(1.08); }
 .real-play svg { width: 22px; height: 22px; }
