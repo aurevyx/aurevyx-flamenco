@@ -148,6 +148,8 @@ window.STORE_TEXT = {
       'm.okCopy': 'Esta tienda aún no ha agregado sus datos de contacto. Copia tu pedido y envíalo directamente al vendedor.',
       'm.orderText': 'Resumen del pedido',
       'm.mail': 'Enviar por correo', 'm.wa': 'Enviar por WhatsApp', 'm.copy': 'Copiar pedido', 'm.copied': 'Copiado',
+      'm.paypal': 'Pagar {total} con PayPal / Tarjeta',
+      'm.paypalHint': '¿Quieres agilizar tu pedido? Envía tu resumen arriba y paga ya de forma segura con PayPal o tarjeta (o espera a pagar por Bizum).',
       'm.total': 'Total', 'm.back': 'Atrás', 'm.next': 'Siguiente', 'm.review': 'Revisar pedido', 'm.done': 'Cerrar',
       'm.errName': 'Escribe su nombre.', 'm.errStory': 'Escribe al menos 20 caracteres sobre esa persona.',
       'm.errBuyer': 'Escribe tu nombre.', 'm.errEmail': 'Revisa el correo.',

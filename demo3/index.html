@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,400..700&family=Hanken+Grotesk:wght@400..700&display=swap">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -457,6 +457,10 @@
           <a class="btn" id="sendWa" target="_blank" rel="noopener" hidden data-i18n="m.wa">Send on WhatsApp</a>
           <button class="btn ghost" type="button" id="copyOrder" data-i18n="m.copy">Copy order</button>
         </div>
+        <div class="pay-box" id="payBox" hidden>
+          <p class="pay-hint" data-i18n="m.paypalHint">Want to speed up your order? Send your summary above and pay securely right now with PayPal or card (or wait to pay via Bizum).</p>
+          <a class="btn btn-paypal" id="payPaypal" target="_blank" rel="noopener" data-i18n="m.paypal">Pay with PayPal / Card</a>
+        </div>
       </div>
     </div>
   </form>
@@ -467,9 +471,9 @@
   </div>
 </dialog>
 
-<script src="config.js?v=9"></script>
-<script src="text.js?v=9"></script>
+<script src="config.js?v=11"></script>
+<script src="text.js?v=11"></script>
 <script src="songs.js"></script>
-<script src="script.js?v=9"></script>
+<script src="script.js?v=11"></script>
 </body>
 </html>

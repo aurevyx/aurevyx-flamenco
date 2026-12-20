@@ -26,6 +26,7 @@ const BRAND = CFG.brand || 'Custom Songs';
 const money = (n) => CFG.currency === '€' ? n + '€' : (CFG.currency || '$') + n;
 const WHATSAPP = String(CFG.whatsapp || '').replace(/\D/g, '');
 const ORDER_EMAIL = String(CFG.orderEmail || '').trim();
+const PAYPAL_ME = String(CFG.paypalMe || '').trim().replace(/\/+$/, '');
 const byId = (arr, id) => arr.find((x) => x.id === id);
 
 /* ---------- LANGUAGE ---------- */
@@ -395,6 +396,17 @@ function showStep() {
     mail.hidden = !ORDER_EMAIL; wa.hidden = !WHATSAPP;
     if (ORDER_EMAIL) mail.href = `mailto:${ORDER_EMAIL}?subject=${enc(t('o.title', null, true))}&body=${enc(text.replace(/\n/g, '\r\n'))}`;
     if (WHATSAPP) wa.href = `https://wa.me/${WHATSAPP}?text=${enc(text)}`;
+    const payBox = $('#payBox'), payBtn = $('#payPaypal');
+    if (payBox && payBtn) {
+      payBox.hidden = !PAYPAL_ME;
+      if (PAYPAL_ME) {
+        const amt = total();
+        payBtn.href = offer().from || !amt ? PAYPAL_ME : `${PAYPAL_ME}/${amt}EUR`;
+        payBtn.textContent = lang === 'es'
+          ? t('m.paypal', { total: totalText() }, true)
+          : `Pay ${totalText()} with PayPal / Card`;
+      }
+    }
     $('#copyOrder').className = ORDER_EMAIL || WHATSAPP ? 'btn ghost' : 'btn';
     $('#copyOrder').textContent = t('m.copy', null, true);
   }

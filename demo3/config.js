@@ -11,6 +11,7 @@ window.STORE_CONFIG = {
   // While both are empty, buyers can only copy their order as text.
   orderEmail: 'aurevyxx@gmail.com',
   whatsapp: '34605406748',
+  paypalMe: 'https://paypal.me/AurevyxFlamenco',
   youtube: 'https://www.youtube.com/@aurevyxflamenco',
 
   currency: '€',
