@@ -53,7 +53,7 @@ window.STORE_TEXT = {
       'nav.samples': 'Muestras', 'nav.how': 'Cómo funciona', 'nav.styles': 'Estilos', 'nav.pricing': 'Precios',
       'nav.reviews': 'Opiniones', 'nav.faq': 'Preguntas', 'nav.cta': 'Crear una canción', 'nav.lang': 'Idioma', 'nav.main': 'Principal',
 
-      'hero.eyebrow': 'Tu canción personalizada desde {from} · Todos los estilos',
+      'hero.eyebrow': 'Canciones a medida · Todos los estilos musicales',
       'hero.priceCall': 'Tu canción personalizada <em>desde {from}</em>',
       'hero.h1': 'Convierte su historia en una <em>canción única</em> con alma y emoción.',
       'hero.sub': 'Cuéntanos sobre esa persona con unas respuestas sencillas. Escribimos la letra con tus recuerdos y producimos tu canción en <strong>cualquier estilo que nos pidas</strong> —flamenco, bachata, pop, urbano, balada, salsa, rock o cualquier otro— lista para emocionar.',
