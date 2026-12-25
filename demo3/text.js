@@ -12,6 +12,7 @@ window.STORE_TEXT = {
   strings: {
     en: {
       'doc.title': '{brand} · Custom songs',
+      'hero.priceCall': 'Your custom song <em>from {from}</em>',
       'rot': ['Mom', 'your wedding', 'his 40th birthday', 'Grandpa', 'your best friend', 'your anniversary'],
       'final.note': 'From {from} · One payment',
       'foot.rights': '© {year} {brand}',
@@ -53,6 +54,7 @@ window.STORE_TEXT = {
       'nav.reviews': 'Opiniones', 'nav.faq': 'Preguntas', 'nav.cta': 'Crear una canción', 'nav.lang': 'Idioma', 'nav.main': 'Principal',
 
       'hero.eyebrow': 'Tu canción personalizada desde {from} · Todos los estilos',
+      'hero.priceCall': 'Tu canción personalizada <em>desde {from}</em>',
       'hero.h1': 'Convierte su historia en una <em>canción única</em> con alma y emoción.',
       'hero.sub': 'Cuéntanos sobre esa persona con unas respuestas sencillas. Escribimos la letra con tus recuerdos y producimos tu canción en <strong>cualquier estilo que nos pidas</strong> —flamenco, bachata, pop, urbano, balada, salsa, rock o cualquier otro— lista para emocionar.',
       'hero.cta': 'Crear su canción · desde {from}', 'hero.listen': 'Escuchar una muestra',
