@@ -22,7 +22,7 @@ window.STORE_CONFIG = {
   // Song packages. `featured: true` highlights one card.
   packages: [
     {
-      id: 'essential', price: 19,
+      id: 'essential', price: 9.99,
       name: { en: 'Essential Pack', es: 'Pack Esencial' },
       tagline: { en: 'Ideal to send an unforgettable dedication on WhatsApp.', es: 'Ideal para enviar una dedicatoria inolvidable por WhatsApp.' },
       items: [

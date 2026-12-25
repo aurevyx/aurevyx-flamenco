@@ -23,7 +23,11 @@ const OTHER_OCC = TXT.otherOccasion || { id: 'other', en: 'Something else' };
 const PLANS = CFG.packages || [], SPECIALS = CFG.specials || [], ADDONS = CFG.addons || [], REVS = CFG.reviews || [];
 const OFFERS = [...PLANS, ...SPECIALS];
 const BRAND = CFG.brand || 'Custom Songs';
-const money = (n) => CFG.currency === '€' ? n + '€' : (CFG.currency || '$') + n;
+const fmtNum = (n) => {
+  const r = Math.round(n * 100) / 100;
+  return Number.isInteger(r) ? String(r) : r.toFixed(2).replace('.', CFG.currency === '€' ? ',' : '.');
+};
+const money = (n) => CFG.currency === '€' ? fmtNum(n) + '€' : (CFG.currency || '$') + fmtNum(n);
 const WHATSAPP = String(CFG.whatsapp || '').replace(/\D/g, '');
 const ORDER_EMAIL = String(CFG.orderEmail || '').trim();
 const PAYPAL_ME = String(CFG.paypalMe || '').trim().replace(/\/+$/, '');
@@ -257,7 +261,7 @@ $('#occs').addEventListener('click', (e) => { const b = e.target.closest('.occ')
 
 const priceOf = (o) => (o.from ? t('price.from', { n: money(o.price) }, true) : money(o.price));
 function renderPlans() {
-  $('#plans').innerHTML = PLANS.map((p) => `<div class="plan ${p.featured ? 'pop' : 'card-d'}">${p.featured ? `<span class="badge">${t('plan.pick')}</span>` : ''}<h3>${esc(L(p.name))}</h3><div class="pr"><sup>${esc(CFG.currency || '$')}</sup>${esc(p.price)}<small>${t('plan.once')}</small></div><p>${esc(L(p.tagline))}</p><ul>${(p.items || []).map((f) => `<li>${icon('check')}<span>${esc(L(f))}</span></li>`).join('')}</ul><button class="btn" type="button" data-plan="${esc(p.id)}">${t('plan.cta', { plan: L(p.name) })}</button></div>`).join('');
+  $('#plans').innerHTML = PLANS.map((p) => `<div class="plan ${p.featured ? 'pop' : 'card-d'}">${p.featured ? `<span class="badge">${t('plan.pick')}</span>` : ''}<h3>${esc(L(p.name))}</h3><div class="pr">${CFG.currency === '€' ? `${esc(fmtNum(p.price))}<sup>€</sup>` : `<sup>${esc(CFG.currency || '$')}</sup>${esc(fmtNum(p.price))}`}<small>${t('plan.once')}</small></div><p>${esc(L(p.tagline))}</p><ul>${(p.items || []).map((f) => `<li>${icon('check')}<span>${esc(L(f))}</span></li>`).join('')}</ul><button class="btn" type="button" data-plan="${esc(p.id)}">${t('plan.cta', { plan: L(p.name) })}</button></div>`).join('');
   $('#extras').innerHTML = SPECIALS.map((x) => `<button class="extra card-d" type="button" data-plan="${esc(x.id)}"><b>${esc(L(x.name))}</b><span>${esc(L(x.text))}</span><em>${esc(priceOf(x))} · ${t('special.cta')}</em></button>`).join('');
   $('#moreTitle').hidden = $('#extras').hidden = !SPECIALS.length;
 }
@@ -400,7 +404,7 @@ function showStep() {
     if (payBox && payBtn) {
       payBox.hidden = !PAYPAL_ME;
       if (PAYPAL_ME) {
-        const amt = total();
+        const amt = Math.round(total() * 100) / 100;
         payBtn.href = offer().from || !amt ? PAYPAL_ME : `${PAYPAL_ME}/${amt}EUR`;
         payBtn.textContent = lang === 'es'
           ? t('m.paypal', { total: totalText() }, true)
